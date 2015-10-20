@@ -9,9 +9,11 @@ Example:
 The default values in the GlobalConstants.java file are:
 
 `public static final String PYTHON_MAIN_SCRIPT_NAME = "hello.py";`
+
 `public static final String PYTHON_PROJECT_ZIP_NAME = "my_python_project.zip";`
 
 If the name of your main script is "my_script.py" and its archive zip name is "my_script.zip", then the values in the GlobalConstants.java file should be changed to:
 
 `public static final String PYTHON_MAIN_SCRIPT_NAME = "my_script.py";`
+
 `public static final String PYTHON_PROJECT_ZIP_NAME = "my_script.zip";`
