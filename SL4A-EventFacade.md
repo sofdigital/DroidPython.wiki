@@ -1,14 +1,8 @@
-<p>Manage the event queue.</p> <br>
+<p>Manage the event queue.</p> 
  <b>Usage Notes:</b><br>
- EventFacade APIs interact with the Event Queue (a data buffer containing up to 1024 event
- entries).<br>
- Events are automatically entered into the Event Queue following API calls such as startSensing()
- and startLocating().<br>
- The Event Facade provides control over how events are entered into (and removed from) the Event
- Queue.<br>
- The Event Queue provides a useful means of recording background events (such as sensor data) when
- the phone is busy with foreground activities.
-
+ <p>EventFacade APIs interact with the Event Queue (a data buffer containing up to 1024 event
+ entries).Events are automatically entered into the Event Queue following API calls such as startSensing()
+ and startLocating(). The Event Facade provides control over how events are entered into (and removed from) the Event Queue. The Event Queue provides a useful means of recording background events (such as sensor data) when the phone is busy with foreground activities.</p><br>
 <table border=1>
 <tr><td><a name="eventClearBuffer"/><b>eventClearBuffer</b></td><td>Clears all events from the event buffer.
 <br>Example (python): droid.eventClearBuffer()
