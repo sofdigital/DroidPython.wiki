@@ -1,6 +1,5 @@
-<h1>SL4A API Help -AndroidFacade</h1>
 <p>Some general purpose Android routines.</p><br>
- <h2>Intents</h2> Intents are returned as a map, in the following form:<br>
+ <b>Intents</b> Intents are returned as a map, in the following form:<br>
  <ul>
  <li><b>action</b> - action.
  <li><b>data</b> - url
