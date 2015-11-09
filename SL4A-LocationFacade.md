@@ -33,8 +33,7 @@
  [{u'thoroughfare': u'Some Street', u'locality': u'Some Town', u'sub_admin_area': u'Some Borough',
  u'admin_area': u'Some City', u'feature_name': u'House Numbers', u'country_code': u'GB',
  u'country_name': u'United Kingdom', u'postal_code': u'ST1 1'}]
-<br>@author Damon Kohler (damonkohler@gmail.com)
-<br>@author Felix Arends (felix.arends@gmail.com)
+
 <table border=1>
 <tr><td><a name="geocode"/><b>geocode</b></td><td>Returns a list of addresses for the given latitude and longitude.
 <br><b>latitude (Double)</b> 
