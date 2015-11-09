@@ -1,5 +1,4 @@
 <p>Manage the event queue.</p> <br>
- <br>
  <b>Usage Notes:</b><br>
  EventFacade APIs interact with the Event Queue (a data buffer containing up to 1024 event
  entries).<br>
@@ -9,7 +8,7 @@
  Queue.<br>
  The Event Queue provides a useful means of recording background events (such as sensor data) when
  the phone is busy with foreground activities.
-<br>@author Felix Arends (felix.arends@gmail.com)
+
 <table border=1>
 <tr><td><a name="eventClearBuffer"/><b>eventClearBuffer</b></td><td>Clears all events from the event buffer.
 <br>Example (python): droid.eventClearBuffer()
