@@ -1,4 +1,4 @@
-This facade exposes basic mediaPlayer functionality.<br>
+This facade exposes basic mediaPlayer functionality.<br><br>
  <b>Usage Notes:</b><br>
  mediaPlayerFacade maintains a list of media streams, identified by a user supplied tag. If the
  tag is null or blank, this tag defaults to "default"<br>
