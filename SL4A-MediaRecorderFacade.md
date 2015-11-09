@@ -1,5 +1,6 @@
 A facade for recording media.<br>
- Guidance notes: Use e.g. '/sdcard/file.ext' for your media destination file. A file extension of
+ <b>Guidance notes:</b><br>
+ Use e.g. '/sdcard/file.ext' for your media destination file. A file extension of
  mpg will use the default settings for format and codec (often h263 which won't work with common
  PC media players). A file extension of mp4 or 3gp will use the appropriate format with the (more
  common) h264 codec. A video player such as QQPlayer (from the android market) plays both codecs
