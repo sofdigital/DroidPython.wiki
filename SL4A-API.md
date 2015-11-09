@@ -1,0 +1,26 @@
+<p>SL4A API Help</p>
+<a href="https://github.com/ainsophical/droid-python/wiki/SL4A---ActivityResultFacade">ActivityResultFacade</a><br>
+<a href="https://github.com/ainsophical/droid-python/wiki/SL4A---AndroidFacade">AndroidFacade</a><br>
+<a href="https://github.com/ainsophical/droid-python/wiki/SL4A--ApplicationManagerFacade">ApplicationManagerFacade</a><br>
+<a href="https://github.com/ainsophical/droid-python/wiki/SL4A-BatteryManagerFacade">BatteryManagerFacade</a><br>
+<a href="https://github.com/ainsophical/droid-python/wiki/SL4A-BluetoothFacade">BluetoothFacade</a><br>
+<a href="https://github.com/ainsophical/droid-python/wiki/SL4A-CameraFacade">CameraFacade</a><br>
+<a href="https://github.com/ainsophical/droid-python/wiki/SL4A-CommonIntentsFacade">CommonIntentsFacade</a><br>
+<a href="https://github.com/ainsophical/droid-python/wiki/SL4A-ContactsFacade">ContactsFacade</a><br>
+<a href="https://github.com/ainsophical/droid-python/wiki/SL4A-EventFacade">EventFacade</a><br>
+<a href="https://github.com/ainsophical/droid-python/wiki/SL4A-EyesFreeFacade">EyesFreeFacade</a><br>
+<a href="https://github.com/ainsophical/droid-python/wiki/SL4A-LocationFacade">LocationFacade</a><br>
+<a href="https://github.com/ainsophical/droid-python/wiki/SL4A-MediaPlayerFacade">MediaPlayerFacade</a><br>
+<a href="https://github.com/ainsophical/droid-python/wiki/SL4A-MediaRecorderFacade">MediaRecorderFacade</a><br>
+<a href="https://github.com/ainsophical/droid-python/wiki/SL4A-PhoneFacade">PhoneFacade</a><br>
+<a href="https://github.com/ainsophical/droid-python/wiki/SL4A-PreferencesFacade">PreferencesFacade</a><br>
+<a href="https://github.com/ainsophical/droid-python/wiki/SL4A-SensorManagerFacade">SensorManagerFacade</a><br>
+<a href="https://github.com/ainsophical/droid-python/wiki/SL4A-SettingsFacade">SettingsFacade</a><br>
+<a href="https://github.com/ainsophical/droid-python/wiki/SL4A-SmsFacade">SmsFacade</a><br>
+<a href="https://github.com/ainsophical/droid-python/wiki/SL4A-SpeechRecognitionFacade">SpeechRecognitionFacade</a><br>
+<a href="https://github.com/ainsophical/droid-python/wiki/SL4A-TextToSpeechFacade">TextToSpeechFacade</a><br>
+<a href="https://github.com/ainsophical/droid-python/wiki/SL4A-ToneGeneratorFacade">ToneGeneratorFacade</a><br>
+<a href="https://github.com/ainsophical/droid-python/wiki/SL4A-UiFacade">UiFacade</a><br>
+<a href="https://github.com/ainsophical/droid-python/wiki/SL4A-WakeLockFacade">WakeLockFacade</a><br>
+<a href="https://github.com/ainsophical/droid-python/wiki/SL4A-WebCamFacade">WebCamFacade</a><br>
+<a href="https://github.com/ainsophical/droid-python/wiki/SL4A-WifiFacade">WifiFacade</a><br>
