@@ -1,5 +1,4 @@
-<p>Bluetooth functions.</p>
-<br><p>Min SDK level=5</p>
+<p>Bluetooth functions. Min SDK level=5</p><br>
 <table border=1>
 <tr><td><a name="bluetoothAccept"/><b>bluetoothAccept</b></td><td>Listens for and accepts a Bluetooth connection. Blocks until the connection is established or fails.
 <br><b>uuid (String)</b>  (default=457807c0-4897-11df-9879-0800200c9a66)
