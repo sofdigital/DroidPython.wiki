@@ -6,14 +6,11 @@ This facade exposes basic mediaPlayer functionality.<br>
  This will look for a media file at /sdcard/MP3/sample.mp3. Other urls should work. If the file
  exists and is playable, this will return a true otherwise it will return a false.
  
- <br>
  If play=true, then the media file will play immediately, otherwise it will wait for a
  <a href="#mediaPlayStart">mediaPlayerStart</a> command.
  
- <br>
  When done with the resource, use <a href="#mediaPlayClose">mediaPlayClose</a>
  
- <br>
  You can get information about the loaded media with <a href="#mediaPlayInfo">mediaPlayInfo</a> This
  returns a map with the following elements:
  <ul>
