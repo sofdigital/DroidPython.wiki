@@ -1,12 +1,12 @@
 Manages access to camera streaming.
  <br>
- <h3>Usage Notes</h3>
+ <b>Usage Notes</b>
  <br><b>webCamStart</b> and <b>webCamStop</b> are used to start and stop an Mpeg stream on a given port. <b>webcamAdjustQuality</b> is used to ajust the quality of the streaming video.
  <br><b>cameraStartPreview</b> is used to get access to the camera preview screen. It will generate "preview" events as images become available.
  <br>The preview has two modes: data or file. If you pass a non-blank, writable file path to the <b>cameraStartPreview</b> it will store jpg images in that folder. 
  It is up to the caller to clean up these files after the fact. If no file element is provided, 
  the event will include the image data as a base64 encoded string. 
- <h3>Event details</h3>
+ <b>Event details</b>
  <br>The data element of the preview event will be a map, with the following elements defined.
  <ul>
  <li><b>format</b> - currently always "jpeg"
@@ -21,7 +21,7 @@ Manages access to camera streaming.
 <br>Note that "filename", "error" and "data" are mutual exclusive.
 <br>
 <br>The webcam and preview modes use the same resources, so you can't use them both at the same time. Stop one mode before starting the other.
-<br><i>Min SDK level=8</i>
+<br><i>Min SDK level=8</i><br>
 
 <table border=1>
 <tr><td><a name="cameraStartPreview"/><b>cameraStartPreview</b></td><td>Start Preview Mode. Throws \'preview\' events.
