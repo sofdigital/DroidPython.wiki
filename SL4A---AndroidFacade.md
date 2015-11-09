@@ -11,7 +11,7 @@
  <li><b>flags</b> - integer flags.
  </ul>
  <br>
- An intent can be built using the <a href="#makeIntent">makeIntent</a> call, but can also be constructed exterally.
+ <p>An intent can be built using the <a href="#makeIntent">makeIntent</a> call, but can also be constructed exterally.</p>
 <table border=1>
 <tr><td><a name="environment"/><b>environment</b></td><td>A map of various useful environment details
 <br>Map returned:
