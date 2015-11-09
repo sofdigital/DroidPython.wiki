@@ -1,5 +1,5 @@
-Provides access to contacts related functionality.
-<br>@author MeanEYE.rcf (meaneye.rcf@gmail.com
+<p>Provides access to contacts related functionality.</p>
+<br>
 <table border=1>
 <tr><td><a name="contactsGet"/><b>contactsGet</b></td><td>Returns a List of all contacts.
 <br><b>attributes (JSONArray)</b>  (optional)
