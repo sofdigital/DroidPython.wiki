@@ -1,5 +1,5 @@
-This facade exposes basic mediaPlayer functionality.<br><br>
- <b>Usage Notes:</b><br>
+This facade exposes basic mediaPlayer functionality.<br>
+ <b>Usage Notes:</b><br><br>
  mediaPlayerFacade maintains a list of media streams, identified by a user supplied tag. If the
  tag is null or blank, this tag defaults to "default"<br>
  Basic operation is: mediaPlayOpen("file:///sdcard/MP3/sample.mp3","mytag",true)<br>
