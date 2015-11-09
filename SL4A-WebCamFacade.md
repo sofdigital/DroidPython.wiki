@@ -1,5 +1,5 @@
-Manages access to camera streaming.
- <br>
+<p>Manages access to camera streaming.</p>
+
  <b>Usage Notes</b>
  <br><b>webCamStart</b> and <b>webCamStop</b> are used to start and stop an Mpeg stream on a given port. <b>webcamAdjustQuality</b> is used to ajust the quality of the streaming video.
  <br><b>cameraStartPreview</b> is used to get access to the camera preview screen. It will generate "preview" events as images become available.
@@ -21,7 +21,7 @@ Manages access to camera streaming.
 <br>Note that "filename", "error" and "data" are mutual exclusive.
 <br>
 <br>The webcam and preview modes use the same resources, so you can't use them both at the same time. Stop one mode before starting the other.
-<br><i>Min SDK level=8</i><br>
+<p><i>Min SDK level=8</i></p>
 
 <table border=1>
 <tr><td><a name="cameraStartPreview"/><b>cameraStartPreview</b></td><td>Start Preview Mode. Throws \'preview\' events.
