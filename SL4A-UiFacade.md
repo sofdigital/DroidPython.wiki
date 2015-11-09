@@ -57,7 +57,7 @@
  convenience functions that create, display and return the relevant dialogs in one call.<br>
  There is only ever one instance of a dialog. Any dialogCreate call will cause the existing dialog
  to be destroyed.
-<br>@author MeanEYE.rcf (meaneye.rcf@gmail.com)
+<br>
 <table border=1>
 <tr><td><a name="addContextMenuItem"/><b>addContextMenuItem</b></td><td>Adds a new item to context menu.
 <br><b>label (String)</b> label for this menu item
